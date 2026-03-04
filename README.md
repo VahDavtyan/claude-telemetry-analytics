@@ -84,20 +84,19 @@ provectus/
 ⚙️ Setup Instructions
 
 
-1. Install dependencies
+### 1️⃣ Install dependencies
 
 Install the required Python libraries:
 
 pip install -r requirements.txt
 
-Example requirements.txt:
+Example `requirements.txt`:
 
-pandas
+pandas  
 streamlit
 
 
-
-2. Generate dataset
+### 2️⃣ Generate dataset
 
 The repository includes a script that generates synthetic Claude telemetry data.
 
@@ -107,15 +106,13 @@ python generate_fake_data.py --num-users 30 --num-sessions 500 --days 30 --outpu
 
 This will create:
 
-data/telemetry_logs.jsonl
-
-data/employees.csv
+data/telemetry_logs.jsonl  
+data/employees.csv  
 
 These files simulate Claude Code telemetry logs and developer metadata.
 
 
-
-3️. Run ingestion pipeline
+### 3️⃣ Run ingestion pipeline
 
 Run the main pipeline:
 
@@ -123,18 +120,13 @@ python main.py
 
 This step will:
 
-Create SQLite database (telemetry_analytics.db)
-
-Parse telemetry event streams
-
-Enrich events with employee metadata
-
-Store normalized data in database tables
+Create SQLite database (`telemetry_analytics.db`)  
+Parse telemetry event streams  
+Enrich events with employee metadata  
+Store normalized data in database tables  
 
 
-
-
-4️. Launch dashboard
+### 4️⃣ Launch dashboard
 
 Start the Streamlit dashboard:
 
