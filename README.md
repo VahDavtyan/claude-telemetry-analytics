@@ -26,18 +26,19 @@ The final result is a small analytics platform that converts raw telemetry data 
 
 ---
 
-🏗 Architecture
-Data Flow
+🏗 Architecture Data Flow
 
+```
 Raw Telemetry (JSONL)
-⬇
+        ↓
 Parsing & Transformation (Python ingestion layer)
-⬇
+        ↓
 SQLite Analytics Database
-⬇
+        ↓
 Analytics Queries (SQL + Pandas)
-⬇
+        ↓
 Streamlit Dashboard
+```
 
 This architecture separates the system into clear layers:
 
@@ -52,6 +53,7 @@ Presentation layer – visualizes insights in the dashboard
 ---
 
 📂 Project Structure
+```
 provectus/
 │
 ├── generate_fake_data.py        # Synthetic telemetry data generator
@@ -75,8 +77,10 @@ provectus/
 ├── main.py                      # Pipeline runner
 ├── requirements.txt             # Project dependencies
 └── README.md
+```
 
 ---
+
 ⚙️ Setup Instructions
 
 
@@ -91,7 +95,7 @@ Example requirements.txt:
 pandas
 streamlit
 
-
+```
 
 2. Generate dataset
 
@@ -109,7 +113,7 @@ data/employees.csv
 
 These files simulate Claude Code telemetry logs and developer metadata.
 
-
+```
 
 3️. Run ingestion pipeline
 
@@ -127,7 +131,7 @@ Enrich events with employee metadata
 
 Store normalized data in database tables
 
-
+```
 
 4️. Launch dashboard
 
@@ -142,7 +146,8 @@ http://localhost:8501
 
 ---
 
-📊 Dashboard Features
+📊 Dashboard Features 
+
 KPI Overview
 
 The dashboard provides a quick summary of system usage:
@@ -157,6 +162,8 @@ Total API requests
 
 Analytics Modules
 
+```
+
 The platform includes several analytical views:
 
 Token usage by engineering practice
@@ -170,6 +177,8 @@ Tool success rates
 Peak usage hours
 
 Interactive Filtering
+
+```
 
 Users can filter analytics by engineering practice, allowing stakeholders to analyze usage patterns across different engineering teams.
 
