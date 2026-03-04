@@ -95,7 +95,7 @@ Example requirements.txt:
 pandas
 streamlit
 
-```
+
 
 2. Generate dataset
 
@@ -113,7 +113,7 @@ data/employees.csv
 
 These files simulate Claude Code telemetry logs and developer metadata.
 
-```
+
 
 3️. Run ingestion pipeline
 
@@ -131,7 +131,8 @@ Enrich events with employee metadata
 
 Store normalized data in database tables
 
-```
+
+
 
 4️. Launch dashboard
 
@@ -162,7 +163,8 @@ Total API requests
 
 Analytics Modules
 
-```
+
+
 
 The platform includes several analytical views:
 
@@ -178,7 +180,8 @@ Peak usage hours
 
 Interactive Filtering
 
-```
+
+
 
 Users can filter analytics by engineering practice, allowing stakeholders to analyze usage patterns across different engineering teams.
 
